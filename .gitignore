@@ -1,0 +1,30 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# Data (too large for Git)
+data/raw/
+data/processed/
+
+# Models (large files)
+*.pt
+*.pth
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+kaggle.json
+credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
