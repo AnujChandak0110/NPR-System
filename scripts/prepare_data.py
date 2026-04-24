@@ -1,10 +1,17 @@
 from pathlib import Path
+import sys
+
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 
 from src.data.splits import make_splits
 
 
 if __name__ == "__main__":
-    root = Path(__file__).resolve().parents[1]
+    root = ROOT
     make_splits(
         csv_path=root / "lpr.csv",
         output_dir=root / "artifacts" / "manifests",

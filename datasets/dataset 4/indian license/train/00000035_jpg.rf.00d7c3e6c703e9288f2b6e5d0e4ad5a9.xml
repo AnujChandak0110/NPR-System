@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>00000035_jpg.rf.00d7c3e6c703e9288f2b6e5d0e4ad5a9.jpg</filename>
+	<path>00000035_jpg.rf.00d7c3e6c703e9288f2b6e5d0e4ad5a9.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>0</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>189</xmin>
+			<xmax>425</xmax>
+			<ymin>269</ymin>
+			<ymax>410</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

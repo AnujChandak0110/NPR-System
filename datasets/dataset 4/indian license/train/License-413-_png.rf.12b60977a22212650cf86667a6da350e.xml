@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>License-413-_png.rf.12b60977a22212650cf86667a6da350e.jpg</filename>
+	<path>License-413-_png.rf.12b60977a22212650cf86667a6da350e.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>0</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>22</xmin>
+			<xmax>641</xmax>
+			<ymin>82</ymin>
+			<ymax>601</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

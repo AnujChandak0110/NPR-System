@@ -51,6 +51,30 @@ Generate train/val/test manifests (70/15/15):
 python scripts/prepare_data.py
 ```
 
+### Dataset 4 (Pascal VOC) Support
+
+`datasets/dataset 4/indian license` is a Roboflow-exported Pascal VOC *detection* dataset (XML bounding boxes). It does **not** contain plate text labels, so it is used here to evaluate the *localization* (ROI extraction) stage.
+
+Prepare manifests from the existing `train/valid/test` folders:
+
+```bash
+python scripts/prepare_dataset4_detection.py
+```
+
+This writes:
+
+- `artifacts/manifests/dataset4_detection_train.csv`
+- `artifacts/manifests/dataset4_detection_val.csv`
+- `artifacts/manifests/dataset4_detection_test.csv`
+
+Evaluate the classical localizer against ground-truth boxes (IoU):
+
+```bash
+python scripts/evaluate_localization.py --manifest artifacts/manifests/dataset4_detection_test.csv
+```
+
+Per-image results are saved to `artifacts/evals/localization_dataset4.csv`.
+
 ## Train
 
 ```bash

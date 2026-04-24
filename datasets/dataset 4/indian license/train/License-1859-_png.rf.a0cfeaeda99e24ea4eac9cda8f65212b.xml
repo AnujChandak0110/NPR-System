@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>License-1859-_png.rf.a0cfeaeda99e24ea4eac9cda8f65212b.jpg</filename>
+	<path>License-1859-_png.rf.a0cfeaeda99e24ea4eac9cda8f65212b.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>0</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>16</xmin>
+			<xmax>599</xmax>
+			<ymin>11</ymin>
+			<ymax>565</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>
